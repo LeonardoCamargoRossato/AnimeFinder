@@ -1,0 +1,43 @@
+{
+  "asset_id": "app-icon",
+  "app": "AnimeFinder",
+  "purpose": "Browser favicon and mobile home-screen shortcut",
+  "source": "design/branding/app-icon/Original.png",
+  "origin": "Original generated artwork commissioned by repository owner",
+  "approval": "Implementation and publication requested by owner; visual acceptance pending",
+  "access": "public",
+  "consumers": [
+    "index.html",
+    "public/manifest.webmanifest"
+  ],
+  "derivatives": [
+    {
+      "path": "public/assets/branding/app-icon/Icon32-v1.png",
+      "sha256": "9a94e084cf4896dbda4eaf3566e7bda5fdb62ba6561fd32120a1ded8fbf8021a"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon48-v1.png",
+      "sha256": "5c1991093680de8686fc9bfa740718c6aa7c321c0505cbe4e31089bc45baef06"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon180-v1.png",
+      "sha256": "678e8f52a89b3952428ce8fa84fe2788ba5c7c305111662c3e3999a8fc4a4001"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon192-v1.png",
+      "sha256": "5e3be3eea6c99d212dedaaa74f00d98b234ea9b7c9b2ddd70ed8532f83327bc0"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Icon512-v1.png",
+      "sha256": "ff6de95e87e2d7cbb6c4d2867b5f2a2254e3103b0df9fd2c18bde82532a6c556"
+    },
+    {
+      "path": "public/assets/branding/app-icon/IconMaskable512-v1.png",
+      "sha256": "3578523e6d2489cc3b443540fb68dbc2d4323046134f820fe831a04d529e6124"
+    },
+    {
+      "path": "public/assets/branding/app-icon/Favicon-v1.ico",
+      "sha256": "12b93828821af87ffa009aa5748970970f4c3e88b7782d3c4026ffd5e84a0e04"
+    }
+  ]
+}
